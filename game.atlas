@@ -116,37 +116,44 @@ BuildingIcons/Madinat
   orig: 89, 89
   offset: 0, 0
   index: -1
+BuildingIcons/Matha
+  rotate: false
+  xy: 412, 859
+  size: 90, 90
+  orig: 90, 90
+  offset: 0, 0
+  index: -1
 BuildingIcons/Necropolis
   rotate: false
-  xy: 510, 859
+  xy: 608, 957
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 BuildingIcons/Plaza
   rotate: false
-  xy: 706, 957
+  xy: 804, 1055
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 BuildingIcons/Punic Port
   rotate: false
-  xy: 804, 859
+  xy: 216, 761
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 BuildingIcons/Pura
   rotate: false
-  xy: 216, 761
+  xy: 314, 761
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 BuildingIcons/Sachal
   rotate: false
-  xy: 313, 663
+  xy: 215, 467
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
@@ -159,13 +166,6 @@ BuildingIcons/Seowon
   offset: 0, 0
   index: -1
 BuildingIcons/Uwaybil K'uh
-  rotate: false
-  xy: 705, 565
-  size: 90, 90
-  orig: 90, 90
-  offset: 0, 0
-  index: -1
-BuildingIcons/Vihara
   rotate: false
   xy: 803, 663
   size: 90, 90
@@ -286,42 +286,42 @@ ImprovementIcons/Lo'i Kalo
   index: -1
 ImprovementIcons/Mawaskawe Skote
   rotate: false
-  xy: 510, 957
+  xy: 608, 1055
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 ImprovementIcons/Obshchina
   rotate: false
-  xy: 706, 1055
+  xy: 804, 1153
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 ImprovementIcons/Pairidaeza
   rotate: false
-  xy: 804, 1153
+  xy: 608, 859
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 ImprovementIcons/Potkop
   rotate: false
-  xy: 804, 1055
+  xy: 706, 859
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 ImprovementIcons/Stepwell
   rotate: false
-  xy: 509, 663
+  xy: 313, 369
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 ImprovementIcons/Terraced Farm
   rotate: false
-  xy: 607, 663
+  xy: 411, 369
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
@@ -510,7 +510,7 @@ NationIcons/Majapahit
   index: -1
 NationIcons/Maurya
   rotate: false
-  xy: 412, 859
+  xy: 510, 957
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
@@ -531,7 +531,7 @@ NationIcons/Mexico
   index: -1
 NationIcons/Ming
   rotate: false
-  xy: 804, 1251
+  xy: 510, 859
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
@@ -552,7 +552,7 @@ NationIcons/Neo-Babylonia
   index: -1
 NationIcons/Nepal
   rotate: false
-  xy: 608, 957
+  xy: 706, 1055
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
@@ -566,42 +566,42 @@ NationIcons/Normandy
   index: -1
 NationIcons/Prussia
   rotate: false
-  xy: 706, 859
+  xy: 804, 957
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 NationIcons/Qajar Iran
   rotate: false
-  xy: 412, 761
+  xy: 510, 761
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 NationIcons/Qart Hashdat
   rotate: false
-  xy: 510, 761
+  xy: 608, 761
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 NationIcons/Qing
   rotate: false
-  xy: 608, 761
+  xy: 706, 761
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 NationIcons/Rattanakosin
   rotate: false
-  xy: 706, 761
+  xy: 804, 761
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 NationIcons/Roma
   rotate: false
-  xy: 215, 663
+  xy: 215, 565
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
@@ -615,63 +615,63 @@ NationIcons/Sengoku Japan
   index: -1
 NationIcons/Shawnee
   rotate: false
-  xy: 411, 663
+  xy: 215, 369
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 NationIcons/Silla
   rotate: false
-  xy: 215, 369
+  xy: 313, 467
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 NationIcons/Songhay
   rotate: false
-  xy: 411, 565
+  xy: 509, 663
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 NationIcons/Tawantinsuyu
   rotate: false
-  xy: 411, 467
+  xy: 509, 565
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 NationIcons/The Abbasids
   rotate: false
-  xy: 411, 369
+  xy: 509, 467
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 NationIcons/The Mughals
   rotate: false
-  xy: 509, 467
+  xy: 607, 565
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 NationIcons/The Republic of Pirates
   rotate: false
-  xy: 607, 565
+  xy: 705, 663
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 NationIcons/The United States
   rotate: false
-  xy: 705, 663
+  xy: 509, 369
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 NationIcons/Tonga
   rotate: false
-  xy: 509, 369
+  xy: 607, 467
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
@@ -769,21 +769,21 @@ TileSets/AbsoluteUnits/Units/Garde Impériale
   index: -1
 TileSets/AbsoluteUnits/Units/Geobukseon
   rotate: false
-  xy: 844, 223
+  xy: 916, 223
   size: 64, 60
   orig: 64, 60
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Geobukseon-1
   rotate: false
-  xy: 916, 223
+  xy: 112, 261
   size: 64, 60
   orig: 64, 60
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Geobukseon-2
   rotate: false
-  xy: 112, 261
+  xy: 108, 193
   size: 64, 60
   orig: 64, 60
   offset: 0, 0
@@ -923,14 +923,14 @@ TileSets/AbsoluteUnits/Units/Soldaderas
   index: -1
 TileSets/AbsoluteUnits/Units/Vikingr
   rotate: false
-  xy: 1758, 1646
+  xy: 1758, 1650
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Vikingr-1
   rotate: false
-  xy: 1830, 1650
+  xy: 1830, 1723
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
@@ -991,100 +991,107 @@ TileSets/HexaRealm/Tiles/Caravanaserai
   orig: 64, 65
   offset: 0, 0
   index: -1
+TileSets/HexaRealm/Tiles/Gama
+  rotate: false
+  xy: 844, 227
+  size: 64, 56
+  orig: 64, 56
+  offset: 0, 0
+  index: -1
 TileSets/HexaRealm/Tiles/Hawilt
   rotate: false
-  xy: 108, 188
+  xy: 108, 120
   size: 64, 65
   orig: 64, 65
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Hidden Fortress
   rotate: false
-  xy: 108, 115
+  xy: 108, 47
   size: 64, 65
   orig: 64, 65
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Highland Power Station
   rotate: false
-  xy: 108, 42
+  xy: 844, 154
   size: 64, 65
   orig: 64, 65
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Jaguar Trap
   rotate: false
-  xy: 1717, 1856
+  xy: 916, 150
   size: 64, 65
   orig: 64, 65
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Jinja (Land)
   rotate: false
-  xy: 1789, 1860
+  xy: 1717, 1857
   size: 64, 64
   orig: 64, 64
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Jinja (Sea)
   rotate: false
-  xy: 1861, 1860
+  xy: 1789, 1860
   size: 64, 64
   orig: 64, 64
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Kabaka's Lake
   rotate: false
-  xy: 1933, 1868
+  xy: 1861, 1868
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Lo'i Kalo
   rotate: false
-  xy: 1933, 1795
+  xy: 1933, 1859
   size: 64, 65
   orig: 64, 65
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Obshchina
   rotate: false
-  xy: 1758, 1783
+  xy: 1861, 1795
   size: 64, 65
   orig: 64, 65
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Pairidaeza
   rotate: false
-  xy: 1758, 1710
+  xy: 1789, 1787
   size: 64, 65
   orig: 64, 65
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Potkop
   rotate: false
-  xy: 1830, 1787
+  xy: 1933, 1786
   size: 64, 65
   orig: 64, 65
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Stepwell
   rotate: false
-  xy: 1830, 1714
+  xy: 1758, 1714
   size: 64, 65
   orig: 64, 65
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Water Puppet Theater
   rotate: false
-  xy: 1902, 1722
+  xy: 1830, 1650
   size: 64, 65
   orig: 64, 65
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/Örtöö
   rotate: false
-  xy: 1974, 1722
+  xy: 1902, 1713
   size: 64, 65
   orig: 64, 65
   offset: 0, 0
@@ -1301,7 +1308,7 @@ UnitIcons/Marine Corps
   index: -1
 UnitIcons/Medjay
   rotate: false
-  xy: 608, 1055
+  xy: 706, 1153
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
@@ -1315,28 +1322,28 @@ UnitIcons/Merchant Adventurer
   index: -1
 UnitIcons/Mikasa
   rotate: false
-  xy: 706, 1153
+  xy: 804, 1251
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 UnitIcons/Phalanx
   rotate: false
-  xy: 608, 859
+  xy: 706, 957
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 UnitIcons/Prussian Hussar
   rotate: false
-  xy: 804, 957
+  xy: 804, 859
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 UnitIcons/Purabhettarah
   rotate: false
-  xy: 314, 761
+  xy: 412, 761
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
@@ -1350,14 +1357,14 @@ UnitIcons/Qašti
   index: -1
 UnitIcons/Revenge
   rotate: false
-  xy: 804, 761
+  xy: 215, 663
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 UnitIcons/Roman Legion
   rotate: false
-  xy: 215, 565
+  xy: 313, 663
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
@@ -1371,7 +1378,7 @@ UnitIcons/Sengoku Samurai
   index: -1
 UnitIcons/Sepoy
   rotate: false
-  xy: 215, 467
+  xy: 313, 565
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
@@ -1385,21 +1392,21 @@ UnitIcons/Shinobi
   index: -1
 UnitIcons/Soldaderas
   rotate: false
-  xy: 313, 467
+  xy: 411, 565
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 UnitIcons/Stuka
   rotate: false
-  xy: 313, 369
+  xy: 411, 467
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 UnitIcons/Tehina
   rotate: false
-  xy: 509, 565
+  xy: 607, 663
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
@@ -1490,14 +1497,14 @@ ImprovementIcons/Hidden Fortress
   index: -1
 UnitPromotionIcons/Servitium Debitum
   rotate: false
-  xy: 313, 565
+  xy: 411, 663
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Trained Sherpas
   rotate: false
-  xy: 607, 467
+  xy: 705, 565
   size: 90, 90
   orig: 90, 90
   offset: 0, 0
