@@ -31,7 +31,7 @@
         "name": "Dūnon",
         "uniqueTo": "Gaul",
         "terrainsCanBeBuiltOn": ["Land"],
-        "uniques": ["Comment [+1 [Production] for evry adjacent tile owned by another civilisation]",
+        "uniques": ["Comment [+1 [Production] for every adjacent tile owned by another civilisation]",
                     "[+1 Production] for each adjacent [{non-[Unowned]} {Foreign Land}] <hidden from users>",
                     "Gives a defensive bonus of [50]%",
                     "Must be next to [Foreign Land] <hidden from users>",
