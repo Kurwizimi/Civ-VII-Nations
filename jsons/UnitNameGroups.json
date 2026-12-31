@@ -7,7 +7,7 @@
     },
   {
         "name": "Admiral",
-        "unitNames": ["Ibn Fadlan", "Francisco de Orellana", "Inés Suárez", "Juan Ponce de León", "Freydís Eiríksdóttir", "Guðríðr Þorbjarnardóttir"]
+        "unitNames": ["Francisco de Orellana", "Inés Suárez", "Juan Ponce de León", "Freydís Eiríksdóttir", "Guðríðr Þorbjarnardóttir"]
     },
   {
         "name": "Artist",
@@ -26,8 +26,16 @@
     },
   {
         "name": "Merchant",
-        "unitNames": ["Shang Yang", "Shen Buhai", "Al-Maqdisi", "Al-Shaybani", "Hernando de Soto", "Guðrún Ósvífrsdóttir", "Kjartan Óláfsson", "Njáll Þorgeirsson", "Camille Desmoulins", "Georges Danton",
+        "unitNames": ["Shang Yang", "Shen Buhai", "Al-Maqdisi", "Al-Shaybani", "Ibn Fadlan", "Hernando de Soto", "Guðrún Ósvífrsdóttir", "Kjartan Óláfsson", "Njáll Þorgeirsson", "Camille Desmoulins", "Georges Danton",
                       "Paul Barras", "Chakrabongse", "Dara Rasmi", "Pinklao", "Pridi", "Senanurak", "Wichaichan"]
+    },
+     {
+        "name": "Mandarin",
+        "unitNames": ["Zheng He", "Wang Zhen", "Gang Bing", "Yishiha", "Liu Jin", "Wei Zongxian"]
+    },
+    {
+        "name": "Merchant Adventurer",
+        "unitNames": ["John Cabot", "Michael Bechler", "Edward Colston", "Isaac Hobhouse", "Richard Chancellor", "Sebastian Cabot", "Hugh Willoughby", "William Chester"]
     },
    {
         "name": "Buccaneer",
